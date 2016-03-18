@@ -1,4 +1,4 @@
-# Add Booking Page
+# The Add Booking Page
 
 This page has text boxes that take in the details of a booing. The User enters a user id, the organizations name, the event name, the events description, the lab, the booking date and the booking time.
 
